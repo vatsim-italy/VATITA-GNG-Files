@@ -263,8 +263,8 @@ Shortcut_Map_Target=3,LIMJ SMR\LIMJ Stand Labels
 
 Window_APP_Rotation=32
 
-Airport_Runway_End=24:N040.53.32.558:E014.18.14.947
-Airport_Runway_End=06:N040.52.47.024:E014.16.38.613
+Airport_Runway_End=23:N040.53.32.558:E014.18.14.947
+Airport_Runway_End=05:N040.52.47.024:E014.16.38.613
 
 Shortcut_Map_Target=3,LIRN SMR\LIRN Stand Labels
 
