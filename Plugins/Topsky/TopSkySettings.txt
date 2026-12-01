@@ -268,7 +268,7 @@ FlightLeg_Potential_Risk=0
 FlightLeg_Potential_Predicted=0
 
 // STCA
-
+STCA=0
 STCA_VFR=0
 STCA_AlertSound_Filter=2
 STCA_Filter=2
