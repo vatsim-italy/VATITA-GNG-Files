@@ -7,7 +7,7 @@
         "enableRVSids": false,
         "appSI": "US0,US1,US2,TS1,NE1,ROM",
         "intersections": {
-            "23": "G, E",
+            "23": "G, F, E",
             "05": "A, B, H"
         },
         "sids": {
