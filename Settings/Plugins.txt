@@ -95,7 +95,7 @@ TopSky plugin:ACList/Sector List/m_Column_9: PLV:4:1:10006:59:84:1:TopSky plugin
 TopSky plugin:ACList/Sector List/m_Column_10:STAR:15:1:10012:18:19:1:TopSky plugin::
 TopSky plugin:ACList/Sector List/m_Column_11:RWY:4:1:10010:19:19:1:TopSky plugin::
 DelHel:DelHel:0|0|0|0|0|0|0|1
-VATITA Controller Plugin:ACList/Mode S/m_Visible:1
+VATITA Controller Plugin:ACList/Mode S/m_Visible:0
 VATITA Controller Plugin:ACList/Mode S/m_X:54
 VATITA Controller Plugin:ACList/Mode S/m_Y:458
 VATITA Controller Plugin:ACList/Mode S/m_LineNumber:0
@@ -125,4 +125,7 @@ TopSky plugin:ACList/Traffic Management List 2/m_Column_5:XFL:4:1:10003:105:0:1:
 TopSky plugin:ACList/Traffic Management List 2/m_Column_6:C/S:4:1:10006:59:0:1:TopSky plugin:TopSky plugin:
 TopSky plugin:ACList/Traffic Management List 2/m_Column_7:OUT:4:1:10045:1001:1001:1:TopSky plugin:TopSky plugin:TopSky plugin
 TopSky plugin:ACList/Traffic Management List 1/m_Column_9:PLV:4:1:10006:59:59:1:TopSky plugin:TopSky plugin:TopSky plugin
+CDM Plugin:CDMWindowPositionX:8
+CDM Plugin:CDMWindowPositionY:664
+CDM Plugin:CDMMinimized:1
 END

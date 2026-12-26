@@ -36,12 +36,12 @@ m_ScreenMaximized:1
 m_ShowTitleSelectedAc:1
 m_PlanesListX:4
 m_PlanesListY:398
-m_MetarListX:1781
-m_MetarListY:733
+m_MetarListX:2090
+m_MetarListY:158
 m_VoiceListX:959
 m_VoiceListY:83
-m_ControllerListX:1785
-m_ControllerListY:165
+m_ControllerListX:1890
+m_ControllerListY:153
 m_ShowPlaneRangeRingsTracked:0
 m_ShowPlaneRangeRingsUntracked:0
 m_PlaneRangeRingsDistance1:1.5
