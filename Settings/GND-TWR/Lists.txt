@@ -170,12 +170,12 @@ m_Column:RMK:10:1:19:29:29:1::::7:0.0
 END
 TAXIOUT
 m_Visible:1
-m_X:0
-m_Y:558
+m_X:12
+m_Y:338
 m_LineNumber:0
 m_Resizable:1
 m_OrderingColumn:1
-m_HeaderOnly:1
+m_HeaderOnly:0
 m_Column:ARCID:8:1:9:8:0:1::::7:4.0
 m_Column:ATYP:4:1:16:0:0:1::::7:4.0
 m_Column:CTOT:5:1:10:108:0:1:CDM Plugin:CDM Plugin::0:0.0

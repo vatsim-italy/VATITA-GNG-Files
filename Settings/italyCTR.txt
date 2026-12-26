@@ -22,7 +22,7 @@ END
 SEL
 m_Visible:1
 m_X:1897
-m_Y:89
+m_Y:76
 m_LineNumber:0
 m_Resizable:1
 m_OrderingColumn:4
@@ -39,7 +39,7 @@ m_Column:DEP:5:0:10007:1001:1001:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0
 m_Column:DEST:5:0:10008:1001:1001:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
 END
 FP
-m_Visible:1
+m_Visible:0
 m_X:0
 m_Y:367
 m_LineNumber:20
@@ -140,7 +140,7 @@ m_Column:STS:5:1:3:13:13:1:Ground Radar plugin:Ground Radar plugin:Ground Radar 
 m_Column:RMK:10:1:19:29:29:1::::7:0.0
 END
 ADCS
-m_Visible:1
+m_Visible:0
 m_X:1590
 m_Y:45
 m_LineNumber:0

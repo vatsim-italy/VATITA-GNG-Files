@@ -6,9 +6,11 @@ ATIS4:
 PROFILE:LIXX_DEL:20:2
 ATIS2:$radioname
 ATIS3:Feedback helps us get better! Submit yours at vats.im/it/feedback
+ATIS4:
 PROFILE:LIXX_GND:20:3
 ATIS2:$radioname
 ATIS3:Feedback helps us get better! Submit yours at vats.im/it/feedback
+ATIS4:
 PROFILE:LIXX_TWR:50:4
 ATIS2:$radioname
 ATIS3:My active sector map.vatsim.net

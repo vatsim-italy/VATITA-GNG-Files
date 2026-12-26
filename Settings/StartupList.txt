@@ -1,5 +1,5 @@
 STUP
-m_Visible:1
+m_Visible:0
 m_X:178
 m_Y:265
 m_LineNumber:0
